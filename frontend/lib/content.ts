@@ -126,6 +126,21 @@ export const GALLERY: GalleryImage[] = [
   { src: "/work/install-outdoor.jpeg", caption: "Outdoor condenser unit fitted", category: "Outdoor" },
   { src: "/work/office-split.jpeg", caption: "Office climate control", category: "Commercial" },
   { src: "/work/outdoor-row.jpeg", caption: "Multi-unit commercial install", category: "Outdoor" },
+  { src: "/work/samsung-split-closeup.jpeg", caption: "New Samsung inverter unit installed", category: "Residential" },
+  { src: "/work/samsung-bedroom-split.jpeg", caption: "Samsung wall-split in a main bedroom", category: "Residential" },
+  { src: "/work/bedroom-split-coastal.jpeg", caption: "Bedroom comfort cooling", category: "Residential" },
+  { src: "/work/main-bedroom-split.jpeg", caption: "Neat bedroom wall-split install", category: "Residential" },
+  { src: "/work/guest-bedroom-split.jpeg", caption: "Guest bedroom aircon install", category: "Residential" },
+  { src: "/work/poolside-bedroom-split.jpeg", caption: "Poolside bedroom wall-split", category: "Residential" },
+  { src: "/work/lounge-split.jpeg", caption: "Lounge climate control", category: "Residential" },
+  { src: "/work/modern-lounge-split.jpeg", caption: "Clean install in a modern lounge", category: "Residential" },
+  { src: "/work/family-room-split.jpeg", caption: "Family room wall-split", category: "Residential" },
+  { src: "/work/tv-room-split.jpeg", caption: "TV room cooling install", category: "Residential" },
+  { src: "/work/midea-wall-split.jpeg", caption: "Midea wall-split mounted and running", category: "Residential" },
+  { src: "/work/install-in-progress.jpeg", caption: "Wall-split installation in progress", category: "Residential" },
+  { src: "/work/condenser-patio.jpeg", caption: "Midea outdoor unit at a patio", category: "Outdoor" },
+  { src: "/work/courtyard-condenser.jpeg", caption: "Courtyard condenser with neat trunking", category: "Outdoor" },
+  { src: "/work/garden-condenser.jpeg", caption: "Outdoor unit fitted in a garden corner", category: "Outdoor" },
 ];
 
 export const SECTORS = [
